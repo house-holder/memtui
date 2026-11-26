@@ -8,6 +8,7 @@ version = "0.3.0"
 description = "A tiny x86-64-flavored computer in your terminal: step through assembly and watch every bit change"
 readme = "README.md"
 requires-python = ">=3.10"
+license = "MIT"
 keywords = ["assembly", "x86", "emulator", "education", "tui", "curses"]
 classifiers = [
     "Environment :: Console :: Curses",

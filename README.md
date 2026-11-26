@@ -171,3 +171,7 @@ So the programs are real assembly, but the machine code isn't real x86.
 - `memtui --list` lists the examples.
 - `python3 -m unittest discover -s tests` runs the tests. Most of them drive
   the real UI on a fake screen.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
